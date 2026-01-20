@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "aws": {
+      "command": "uv",
+      "args": ["run", "--with", "awslabs.aws-api-mcp-server", "awslabs.aws-api-mcp-server"],
+      "env": {
+        "AWS_REGION": "sa-east-1"
+      }
+    }
+  }
+}
